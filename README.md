@@ -4,8 +4,6 @@
 
 # NetWatch | Olay günlüğü demosu
 
-[Canlı demo](https://fatihbykll.github.io/demos/netwatch/)
-
 Altı kurgusal sistem olayını önceliğe göre filtreleyen, çevrimdışı çalışan bir arayüz. Bu bağımsız örnekte ağ dinleme, gerçek günlükler, kimlik bilgisi toplama veya sunucu bağlantısı bulunmaz.
 
 ## Çalıştırma
@@ -25,8 +23,6 @@ Depoyu indirin ve `index.html` dosyasını tarayıcıda açın. Paket kurulumu g
 <a id="english"></a>
 
 ## NetWatch · Event log
-
-[Live demo](https://fatihbykll.github.io/demos/netwatch/)
 
 This offline dashboard filters six fictional system events by priority. All data stays in the browser. The demo does not monitor traffic, collect credentials or contact a server.
 
