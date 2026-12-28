@@ -1,0 +1,14 @@
+body{background:#07131e;color:#eefaff;font:1rem/1.5 system-ui;margin:0}
+main{max-width:800px;margin:auto;padding:5vw}
+header,section{display:flex;justify-content:space-between;align-items:center}
+b,output{color:#43edce}
+p,span,th{color:#a7bfd3}
+h1{margin:3rem 0 0;font-size:clamp(2rem,6vw,3rem)}
+section{margin:2rem 0 1rem}
+select{color:inherit;font:inherit;padding:.55rem;background:#102939;border:1px solid #406079;border-radius:.5rem}
+table{background:#0c1e2b;border-collapse:collapse;width:100%}
+td,th{padding:1rem;text-align:left;border-bottom:1px solid #254151}
+td:last-child{color:#62e6d1}
+[data-level="Yüksek"] td:last-child{color:#ff928a}
+[data-level="Orta"] td:last-child{color:#ffd078}
+@media(max-width:520px){td,th{padding:.8rem .45rem}body{font-size:.9rem}}
