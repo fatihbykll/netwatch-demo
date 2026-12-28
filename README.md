@@ -2,13 +2,17 @@
 
 <a id="tr"></a>
 
-# NetWatch | Olay günlüğü demosu
+# NetWatch | Olay günlüğü
+
+**İlk proje dönemi** · 2026-12-08 – 2026-12-09
+
+Sistem olaylarını tek bir tabloda incelemek için bir öncelik filtresi geliştirdim. Filtre değiştiğinde görünür kayıt sayısı da güncellenir.
 
 Altı kurgusal sistem olayını önceliğe göre filtreleyen, çevrimdışı çalışan bir arayüz. Bu bağımsız örnekte ağ dinleme, gerçek günlükler, kimlik bilgisi toplama veya sunucu bağlantısı bulunmaz.
 
 ## Çalıştırma
 
-Depoyu indirin ve `index.html` dosyasını tarayıcıda açın. Paket kurulumu gerekmez.
+Bu klasördeki `index.html` dosyasını tarayıcıda açın. Paket kurulumu gerekmez.
 
 ## Kontrol
 
@@ -23,6 +27,10 @@ Depoyu indirin ve `index.html` dosyasını tarayıcıda açın. Paket kurulumu g
 <a id="english"></a>
 
 ## NetWatch · Event log
+
+**Original project period** · 2026-12-08 – 2026-12-09
+
+I built a priority filter for a system event log. The visible event count updates with each selection.
 
 This offline dashboard filters six fictional system events by priority. All data stays in the browser. The demo does not monitor traffic, collect credentials or contact a server.
 
